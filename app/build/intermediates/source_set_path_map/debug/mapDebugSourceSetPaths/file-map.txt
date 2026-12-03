@@ -1,0 +1,58 @@
+com.mohsinini.rivopad.app-startup-runtime-1.1.1-0 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\000369afaee3d67468fb52d06f55edfc\transformed\startup-runtime-1.1.1\res
+com.mohsinini.rivopad.app-material-icons-extended-release-1 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\015bda346194f96da36b47d22d43f065\transformed\material-icons-extended-release\res
+com.mohsinini.rivopad.app-graphics-path-1.0.1-2 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\155cdc88d219bf40076045cde4b27d88\transformed\graphics-path-1.0.1\res
+com.mohsinini.rivopad.app-activity-compose-1.9.3-3 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\190c40c3fdd49ca68d3db8ffda6747ca\transformed\activity-compose-1.9.3\res
+com.mohsinini.rivopad.app-lifecycle-runtime-release-4 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\2292eea8496c7094637560c9c0140330\transformed\lifecycle-runtime-release\res
+com.mohsinini.rivopad.app-navigation-runtime-2.8.8-5 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\2a6c00ccb3961b49be0248be0b313620\transformed\navigation-runtime-2.8.8\res
+com.mohsinini.rivopad.app-animation-release-6 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\2b4a6af3d679b625a5f4ce091a5f9658\transformed\animation-release\res
+com.mohsinini.rivopad.app-runtime-saveable-release-7 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\316034eb9d34ce3273fb07cfc2574744\transformed\runtime-saveable-release\res
+com.mohsinini.rivopad.app-core-ktx-1.13.1-8 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\4345ac6f395de15eb71a1cd2f5da612d\transformed\core-ktx-1.13.1\res
+com.mohsinini.rivopad.app-activity-ktx-1.9.3-9 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\4ab2d65f28dcf4bea14a994f9b9ab59b\transformed\activity-ktx-1.9.3\res
+com.mohsinini.rivopad.app-navigation-common-2.8.8-10 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\4be79dd63573ec3d5f9b45f7ec5d61ad\transformed\navigation-common-2.8.8\res
+com.mohsinini.rivopad.app-foundation-layout-release-11 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\5154b04c85933c4f7e0bd7b84ff714fd\transformed\foundation-layout-release\res
+com.mohsinini.rivopad.app-ui-tooling-data-release-12 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\56f1f77ccf66cbed535737c0304fe9d5\transformed\ui-tooling-data-release\res
+com.mohsinini.rivopad.app-ui-tooling-release-13 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\575d83549ad5c6b72e6500a552e149f9\transformed\ui-tooling-release\res
+com.mohsinini.rivopad.app-profileinstaller-1.3.1-14 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\598ebb1685a9b7b33d773c7aab13b844\transformed\profileinstaller-1.3.1\res
+com.mohsinini.rivopad.app-lifecycle-viewmodel-release-15 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\5b6b746c3e9ee319979449ef83544a1f\transformed\lifecycle-viewmodel-release\res
+com.mohsinini.rivopad.app-runtime-release-16 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\5c227450c9d2de492c2af79527a8f60b\transformed\runtime-release\res
+com.mohsinini.rivopad.app-annotation-experimental-1.4.1-17 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\5de589326f3ac7112bed9abbc9eef271\transformed\annotation-experimental-1.4.1\res
+com.mohsinini.rivopad.app-lifecycle-viewmodel-savedstate-2.8.5-18 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\6117f29adbf1ad8975c4805d14bcdf88\transformed\lifecycle-viewmodel-savedstate-2.8.5\res
+com.mohsinini.rivopad.app-navigation-compose-2.8.8-19 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\62eeafbbb962d3b3119d106b2d9ab98f\transformed\navigation-compose-2.8.8\res
+com.mohsinini.rivopad.app-animation-core-release-20 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\70807765185a3a6b8e27cf2c352dd64c\transformed\animation-core-release\res
+com.mohsinini.rivopad.app-lifecycle-viewmodel-ktx-2.8.5-21 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\7281e62abd1e32065511df341939501c\transformed\lifecycle-viewmodel-ktx-2.8.5\res
+com.mohsinini.rivopad.app-room-runtime-2.6.1-22 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\77dc244fd34b9e377ea911dce0b718ab\transformed\room-runtime-2.6.1\res
+com.mohsinini.rivopad.app-ui-unit-release-23 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\7a670babbbcc466346e592210bb98ea7\transformed\ui-unit-release\res
+com.mohsinini.rivopad.app-ui-graphics-release-24 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\8587ae3bb8bb9667238e7a7a7d80053d\transformed\ui-graphics-release\res
+com.mohsinini.rivopad.app-sqlite-2.4.0-25 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\8672bf5bec74c5bb1a46aeb7fb9e6f35\transformed\sqlite-2.4.0\res
+com.mohsinini.rivopad.app-ui-util-release-26 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\a0591eb2a2fc26c9ec1af814f178a9cd\transformed\ui-util-release\res
+com.mohsinini.rivopad.app-navigation-runtime-ktx-2.8.8-27 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\a0d34d0ab07f2bf0143dc7285d265f29\transformed\navigation-runtime-ktx-2.8.8\res
+com.mohsinini.rivopad.app-ui-geometry-release-28 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\a254080f3fdd339f68bc1f50cbbf9ed4\transformed\ui-geometry-release\res
+com.mohsinini.rivopad.app-lifecycle-runtime-compose-release-29 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\a27c7fa426d40d53e47a7697490a4c84\transformed\lifecycle-runtime-compose-release\res
+com.mohsinini.rivopad.app-lifecycle-runtime-ktx-release-30 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\a48a8ab1a386fba6fcffa4c551e9fc53\transformed\lifecycle-runtime-ktx-release\res
+com.mohsinini.rivopad.app-savedstate-1.2.1-31 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\b08ec41a2114d4918ed8ebf3a62166e4\transformed\savedstate-1.2.1\res
+com.mohsinini.rivopad.app-core-runtime-2.2.0-32 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\b22e1c88d7fa6cb5baca9d86228b1311\transformed\core-runtime-2.2.0\res
+com.mohsinini.rivopad.app-ui-tooling-preview-release-33 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\b6998053d610c704cc9613912dceed2d\transformed\ui-tooling-preview-release\res
+com.mohsinini.rivopad.app-material3-release-34 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\b90db2e63bc62e0b0803691c290a731e\transformed\material3-release\res
+com.mohsinini.rivopad.app-lifecycle-livedata-core-2.8.5-35 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\bc6a94644393711a50548f835dbeadbe\transformed\lifecycle-livedata-core-2.8.5\res
+com.mohsinini.rivopad.app-lifecycle-process-2.8.5-36 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\bd4c699813da6a03b21e1effb59df5c6\transformed\lifecycle-process-2.8.5\res
+com.mohsinini.rivopad.app-customview-poolingcontainer-1.0.0-37 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\c554ff60c2ce0ba26201c8386d041825\transformed\customview-poolingcontainer-1.0.0\res
+com.mohsinini.rivopad.app-navigation-common-ktx-2.8.8-38 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\c95384b79213ae6ad1c25cd27779f62e\transformed\navigation-common-ktx-2.8.8\res
+com.mohsinini.rivopad.app-room-ktx-2.6.1-39 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\ce0b8e9a06c8b358e850ae8bc0490b88\transformed\room-ktx-2.6.1\res
+com.mohsinini.rivopad.app-material-release-40 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\d061dc21fe1ea8aa3e240a28e8f569b4\transformed\material-release\res
+com.mohsinini.rivopad.app-ui-text-release-41 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\d3af178b1155247ceec42c5d8806e2a3\transformed\ui-text-release\res
+com.mohsinini.rivopad.app-core-1.13.1-42 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\d4903f4ca4284d5a616d62ec57db918c\transformed\core-1.13.1\res
+com.mohsinini.rivopad.app-material-ripple-release-43 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\d79cdc92039003b100d2ddddb412cdcc\transformed\material-ripple-release\res
+com.mohsinini.rivopad.app-sqlite-framework-2.4.0-44 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\dcb046828f726d33398dfc92a502d888\transformed\sqlite-framework-2.4.0\res
+com.mohsinini.rivopad.app-emoji2-1.3.0-45 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\e11ed3b3c1601da88ece01260afc733f\transformed\emoji2-1.3.0\res
+com.mohsinini.rivopad.app-savedstate-ktx-1.2.1-46 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\e56a9f2e89594e0d3ad5f0607da64de0\transformed\savedstate-ktx-1.2.1\res
+com.mohsinini.rivopad.app-activity-1.9.3-47 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\e6f07792950884ee4d124997d93b9bb4\transformed\activity-1.9.3\res
+com.mohsinini.rivopad.app-lifecycle-viewmodel-compose-release-48 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\e793bb772afbe6f0872d5488a87eb5b2\transformed\lifecycle-viewmodel-compose-release\res
+com.mohsinini.rivopad.app-foundation-release-49 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\e852dd06e4167b0ba92255b77cc857fa\transformed\foundation-release\res
+com.mohsinini.rivopad.app-material-icons-core-release-50 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\ea26134ce2936b0f304a29cb632f82f5\transformed\material-icons-core-release\res
+com.mohsinini.rivopad.app-ui-release-51 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\eafce1c9ff59b5f749bd31a3cebed60d\transformed\ui-release\res
+com.mohsinini.rivopad.app-resValues-52 D:\Antigravity\RivoPad\app\build\generated\res\resValues\debug
+com.mohsinini.rivopad.app-packageDebugResources-53 D:\Antigravity\RivoPad\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.mohsinini.rivopad.app-packageDebugResources-54 D:\Antigravity\RivoPad\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.mohsinini.rivopad.app-debug-55 D:\Antigravity\RivoPad\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.mohsinini.rivopad.app-debug-56 D:\Antigravity\RivoPad\app\src\debug\res
+com.mohsinini.rivopad.app-main-57 D:\Antigravity\RivoPad\app\src\main\res

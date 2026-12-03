@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp white folded notepad page centered in 66dp adaptive safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,30.5 A4.5,4.5 0 0 1 35.5,26 L61,26 L77,42 L77,77.5 A4.5,4.5 0 0 1 72.5,82 L35.5,82 A4.5,4.5 0 0 1 31,77.5 Z" />
+    <!-- Flat folded corner flap -->
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M61,26 L61,42 L77,42 Z" />
+    <!-- Vibrant blue header accent bar -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M41.25,39 L52.75,39 A2.25,2.25 0 0 1 52.75,43.5 L41.25,43.5 A2.25,2.25 0 0 1 41.25,39 Z" />
+    <!-- Crisp deep navy note lines -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M40.75,50 L67.25,50 A1.75,1.75 0 0 1 67.25,53.5 L40.75,53.5 A1.75,1.75 0 0 1 40.75,50 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M40.75,58.5 L61.25,58.5 A1.75,1.75 0 0 1 61.25,62 L40.75,62 A1.75,1.75 0 0 1 40.75,58.5 Z" />
+    <!-- Checklist row -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M40.4,67.5 L43.1,67.5 A1.4,1.4 0 0 1 44.5,68.9 L44.5,71.6 A1.4,1.4 0 0 1 43.1,73 L40.4,73 A1.4,1.4 0 0 1 39,71.6 L39,68.9 A1.4,1.4 0 0 1 40.4,67.5 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M49.75,68.5 L66.25,68.5 A1.75,1.75 0 0 1 66.25,72 L49.75,72 A1.75,1.75 0 0 1 49.75,68.5 Z" />
+</vector>
